@@ -1,0 +1,4 @@
+-- EduPath Seed Template (Fase 2)
+-- Konten MVP (3 kategori, 3 kursus, 15 bab, 75 pelajaran) akan ditambahkan pada Fase 3 & 4.
+-- Untuk menetapkan super_admin pertama setelah registrasi di Supabase Auth:
+-- INSERT INTO public.user_roles (user_id, role) VALUES ('<USER_UUID>', 'super_admin') ON CONFLICT DO NOTHING;
