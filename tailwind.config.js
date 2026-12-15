@@ -25,5 +25,3 @@ export default {
   },
   plugins: [],
 };
-git add .
-git 
